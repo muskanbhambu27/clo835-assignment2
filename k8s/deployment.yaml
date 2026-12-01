@@ -14,6 +14,7 @@ spec:
     spec:
       containers:
         - name: clo835-container
-          image: mmuskan24/clo835-app:0.3
+          image: mmuskan24/clo835-app:0.2
+          imagePullPolicy: Always
           ports:
             - containerPort: 8080

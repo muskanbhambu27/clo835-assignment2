@@ -5,7 +5,7 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 VERSION = "0.2"
-MESSAGE = "Hello world from the CLO835 class and 135054252!"
+MESSAGE = "Hello world from the CLO835 class!"
 PORT = 8080
 
 
